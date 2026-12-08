@@ -1,4 +1,4 @@
-# llm-zeromul-taegeuk-aje
+* [한국어 (`README_ko.md`)](./README_ko.md)  
 
 **Taegeuk Dual-Radix (16⁴ x 3³) & 2.25 (9/4) Boundary Dynamics-Based Encryption-Inference Integrated Zero-MUL 1.58-Bit AI Accelerator and 64-PE Secure SoC**
 
@@ -7,6 +7,7 @@
 * **Repository:** https://github.com
 * **Date:** December 8, 2026
 
+* **Papers:** [한국어 논문 (`PAPER.md`)](./PAPER_LLM_ZEROMUL_TAEGEUK_AJE_KO.md) | [English Paper (`PAPER_EN.md`)](./PAPER_LLM_ZEROMUL_TAEGEUK_AJE_EN.md)
 ---
 
 ## Overview
