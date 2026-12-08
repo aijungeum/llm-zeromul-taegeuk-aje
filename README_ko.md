@@ -7,6 +7,7 @@
 * **저장소:** https://github.com
 * **작성일:** 2026년 12월 8일
 
+* **Papers:** [한국어 논문](./PAPER_LLM_ZEROMUL_TAEGEUK_AJE_KO.md) | [English Paper](./PAPER_LLM_ZEROMUL_TAEGEUK_AJE_EN.md)
 ---
 
 ## 개요 (Overview)
