@@ -1,3 +1,5 @@
+// AiJungEum: https://github.com/aijungeum/font-aijungeum
+
 #![allow(clippy::needless_range_loop)]
 
 use rayon::prelude::*;
