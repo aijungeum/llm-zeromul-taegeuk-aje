@@ -4,7 +4,7 @@
 
 * **저자:** KYG (aijungeum@gmail.com)
 * **소속:** [AiJungEum Research](https://aijungeum.com)
-* **저장소:** https://github.com
+* **저장소:** https://github.com/aijungeum/llm-zeromul-taegeuk-aje  
 * **작성일:** 2026년 12월 8일
 
 * **Papers:** [한국어 논문](./PAPER_LLM_ZEROMUL_TAEGEUK_AJE_KO.md) | [English Paper](./PAPER_LLM_ZEROMUL_TAEGEUK_AJE_EN.md)
@@ -87,3 +87,6 @@
 1. KYG, "태극 이중 진법(16⁴ x 3³) 위상 수렴과 2.25(9/4) 지수 바닥 경계에 관한 연구: 4D 소수 동역학에서 상수 시간 MDS 스펀지 해시까지", AiJungEum Research, 2026년 11월 29일.
 2. KYG, "비트코인 양자내성 전환을 위한 비대칭 방어형 512비트 상수 시간 스펀지 해시(Taegeuk Dual-Radix Sponge) 연구", AiJungEum Research, 2026년 12월 4일.
 
+
+## License
+Source code is licensed under the MIT License.

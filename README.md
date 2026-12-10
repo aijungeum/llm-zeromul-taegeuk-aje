@@ -6,7 +6,7 @@
 
 * **Author:** KYG (aijungeum@gmail.com)
 * **Affiliation:** [AiJungEum Research](https://aijungeum.com)
-* **Repository:** https://github.com
+* **Repository:** https://github.com/aijungeum/llm-zeromul-taegeuk-aje  
 * **Date:** December 8, 2026
 
 * **Papers:** [한국어 논문](./PAPER_LLM_ZEROMUL_TAEGEUK_AJE_KO.md) | [English Paper](./PAPER_LLM_ZEROMUL_TAEGEUK_AJE_EN.md)
@@ -89,3 +89,6 @@ Unlike conventional balanced ternary architectures (e.g., BitNet) that expose pl
 1. KYG, *"Study on Taegeuk Dual-Radix (16⁴ x 3³) Phase Convergence and 2.25 (9/4) Exponential Floor Boundary: From 4D Prime Dynamics to Constant-Time MDS Sponge Hash"*, AiJungEum Research, November 29, 2026.
 2. KYG, *"Study on Asymmetric Defensive 512-Bit Constant-Time Sponge Hash (Taegeuk Dual-Radix Sponge) for Bitcoin Post-Quantum Transition"*, AiJungEum Research, December 4, 2026.
 
+
+## License
+Source code is licensed under the MIT License.
